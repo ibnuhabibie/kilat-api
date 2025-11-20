@@ -1,0 +1,11 @@
+-- Drop all tables and recreate with correct schema
+DROP TABLE IF EXISTS components CASCADE;
+DROP TABLE IF EXISTS pages CASCADE;
+DROP TABLE IF EXISTS media_assets CASCADE;
+DROP TABLE IF EXISTS content_entries CASCADE;
+DROP TABLE IF EXISTS content_types CASCADE;
+DROP TABLE IF EXISTS workspace_members CASCADE;
+DROP TABLE IF EXISTS workspaces CASCADE;
+DROP TABLE IF EXISTS accounts CASCADE;
+DROP TABLE IF EXISTS sessions CASCADE;
+DROP TABLE IF EXISTS users CASCADE;
